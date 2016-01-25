@@ -11,7 +11,7 @@ This _[dreadful]_ error is caused when content rendered on the server does not m
 ###Common causes and solutions:
 
 - **The _final_ app state from the server does not match the _initial_ app state on the client.**  
-    - Make sure you are rendering the exact same state on the server as in the browser.
+    - Make sure you are rendering the exact same state on the server as in the browser. Add data loaded asynchronously on the server must be immediately and synchronously available on the client.
     - Make sure you are not not conditionally rendering content based on information which is not available on the server such as screen size/resolution. SSR'd content must be fully responsive, meaning you cannot render different views for mobile vs. tablet or desktop.
 - **Randomly generated content mis-mismatch**  
     - Often times a unique ID will be generated for things like form fields and their corresponding labels. You cannot use Math.random() or UUID variants to do this. Instead, can-react components come with a `getUniqueId` method for generating deterministic IDs which are guaranteed to be unique within the entire page.

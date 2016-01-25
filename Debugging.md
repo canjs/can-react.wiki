@@ -6,7 +6,7 @@
 
 > You're trying to render a component to the document using server rendering but the checksum was invalid...
 
-This _[dreadful]_ error is caused when content rendered on the server does not match content rendered in the browser. When content is rendered in the browser and React encounters a checksum on the node to which it is mounting, React will generate a checksum of the client-side (in-memory) rendered component and compare that to the one generated on the server. If there is a mismatch, you will see this error.
+This _[dreadful]_ error is caused when content rendered on the server does not match content rendered in the browser. When content is rendered in the browser and React sees a checksum on the node to which it is mounting, React will attempt to reuse the existing HTML by generating a checksum of the client-side (in-memory) rendered component and compare that to the one generated on the server. If there is a mismatch, you will see this error.
 
 ###Common causes and solutions:
 

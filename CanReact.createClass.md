@@ -1,6 +1,6 @@
 ###CanReact.createClass([prototype])
 
-This is an extension of React.createClass with some important conveniences intended for working efficiently with CanJS and creating self-contained modules. There are a few things to understand when using this extension:
+This is similar to `React.createClass` with some important conveniences intended for working efficiently with CanJS and creating self-contained modules. There are a few things to understand when using this extension:
 
 1. `getInitialState` must return an instance of `can.Map` - read more about **can.Map** in the [CanJS docs](http://canjs.com/docs/can.Map.html).
 - Within the render method, access all of your data using `this.state.attr()` and your views will be refreshed for you when your data changes. 
